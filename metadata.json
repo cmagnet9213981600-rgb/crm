@@ -1,0 +1,8 @@
+{
+  "name": "سامانه مدیریت مشتریان (CRM)",
+  "description": "یک نرم‌افزار مدیریت مشتریان (CRM) مدرن و کاملاً واکنش‌گرا به همراه پنل مدیریت، خط فروش کانبان، تقویم کاری، مدیریت وظایف کارشناسان و گزارش‌های پیشرفته آماری.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
